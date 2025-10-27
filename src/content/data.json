@@ -1,0 +1,55 @@
+﻿{
+  "oab": "OAB/MG 111.637",
+  "hero": {
+    "headline": "Advocacia e Assessoria Jurídica",
+    "subheadline": "Atuação técnica em Administração Pública, contencioso cível e criminal, redação legislativa e processos administrativos para Prefeituras, Câmaras e cidadãos.",
+    "ctaWhatsApp": "Falar no WhatsApp",
+    "ctaEmail": "Enviar e-mail"
+  },
+  "areas": [
+    {
+      "titulo": "Administrativo & Municipal",
+      "descricao": "Pareceres e orientações para a Administração Pública, com foco em legalidade, economicidade e transparência. Apoio a órgãos e entidades em tomadas de decisão, processos internos, publicações oficiais e atendimento a órgãos de controle, sempre com linguagem clara e soluções viáveis para o cotidiano municipal."
+    },
+    {
+      "titulo": "Contencioso Cível",
+      "descricao": "Atuação em processos cíveis com estratégia, técnica e objetividade. Elaboração de petições, recursos e sustentações, acompanhamento de prazos e audiências, análise de risco e tentativa de composição quando favorável. Comunicação constante para que o cliente entenda cada etapa do processo."
+    },
+    {
+      "titulo": "Contencioso Criminal",
+      "descricao": "Defesa responsável em inquéritos e ações penais, com zelo pela ampla defesa e pelo devido processo legal. Atuação em audiências, requerimentos de medidas, recursos e diligências necessárias, buscando sempre a melhor estratégia dentro dos parâmetros éticos e legais."
+    },
+    {
+      "titulo": "Redação Legislativa",
+      "descricao": "Apoio técnico a Câmaras Municipais e Executivos na elaboração de projetos de lei, emendas, decretos e pareceres de comissões. Revisão de técnica legislativa e adequação às normas constitucionais e locais, facilitando o trâmite e a compreensão pelos parlamentares e pela sociedade."
+    },
+    {
+      "titulo": "Tributário Municipal",
+      "descricao": "Atuação em cobrança e execução fiscal, inscrição em dívida ativa, análise de créditos, defesas e recursos. Orientação para melhoria de rotinas de arrecadação e conformidade, buscando maior eficiência na gestão tributária, com atenção ao contribuinte e à legislação vigente."
+    },
+    {
+      "titulo": "Contratos & Convênios Públicos",
+      "descricao": "Análise jurídica de contratos, convênios e instrumentos afins, com foco em conformidade, riscos e execução. Apoio na elaboração, revisão de cláusulas, aditivos e gestão contratual, garantindo segurança jurídica e alinhamento às metas administrativas."
+    }
+  ],
+  "experiencia": [
+    { "tipo": "Prefeitura", "nome": "Alvarenga/MG", "logo": "/logos/alvarenga.png" },
+    { "tipo": "Prefeitura", "nome": "Cuparaque/MG", "logo": "/logos/cuparaque.jpg" },
+    { "tipo": "Câmara", "nome": "Alvarenga/MG", "logo": "/logos/alvarenga.png" },
+    { "tipo": "Câmara", "nome": "Galiléia/MG", "logo": "/logos/galileia.png" }
+  ],
+  "experienciaTexto": "Experiência assessorando Prefeituras e Câmaras Municipais em rotina legislativa, elaboração de minutas, pareceres e acompanhamento de comissões, além de contencioso cível e criminal quando necessário. Apoio a áreas como RH e Tributação, revisão de contratos e convênios e condução de processos administrativos (sindicâncias e PAD) com transparência e segurança jurídica.",
+  "sobre": {
+    "nome": "Karina Botti",
+    "bioCurta": "Advogada com mais de 15 anos de atuação, com foco em Administração Pública, processos administrativos, redação legislativa e contencioso. Experiência prática junto a Prefeituras e Câmaras Municipais, prezando por linguagem clara, técnica apurada e soluções viáveis para a gestão e para o cidadão."
+  },
+  "avisoEtico": "Conteúdo informativo, conforme o Código de Ética da OAB. Não constitui consultoria jurídica individual nem promessa de resultado.",
+  "contato": {
+    "whatsapp": "+5533998169207",
+    "email": "karinabottiadv@gmail.com",
+    "endereco": "Av. Manoel Calhau, 245, Bairro Uirapuru, Conselheiro Pena-MG",
+    "telefone": "(33) 99816-9207",
+    "telefoneE164": "+5533998169207",
+    "maps": "TODO"
+  }
+}

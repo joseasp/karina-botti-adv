@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="520" height="680" viewBox="0 0 520 680">
+  <defs>
+    <linearGradient id="gold-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D8A7" />
+      <stop offset="45%" stop-color="#C0A772" />
+      <stop offset="100%" stop-color="#9E7C4E" />
+    </linearGradient>
+  </defs>
+  <path d="M24 0H496L520 24V656L496 680H24L0 656V24L24 0Z" fill="none" stroke="url(#gold-stroke)" stroke-width="6" />
+  <path d="M40 32H480L488 40V648L480 656H40L32 648V40L40 32Z" fill="none" stroke="rgba(192,167,114,0.45)" stroke-width="2" stroke-dasharray="12 10" />
+</svg>
